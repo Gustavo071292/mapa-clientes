@@ -449,3 +449,76 @@ body {
     color: var(--text-muted);
     text-transform: uppercase;
 }
+
+/* --- REORDENAMIENTO VISUAL EXCLUSIVO PARA MÓVILES --- */
+@media (max-width: 650px) {
+    .ejecucion-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .dashboard-main {
+        display: contents;
+    }
+
+    .dashboard-main > .column-title {
+        order: 1;
+        margin-bottom: 0;
+    }
+
+    .filter-bar {
+        order: 2;
+        margin-bottom: 0;
+        gap: 14px;
+    }
+
+    .colaborador-info {
+        order: 3;
+        margin-bottom: 0;
+    }
+
+    .sop-sidebar {
+        order: 4;
+        margin-top: 0;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .sop-sidebar .column-title {
+        margin-bottom: 14px;
+    }
+
+    .sop-context-info {
+        margin-bottom: 16px;
+    }
+
+    .sop-scroll-area {
+        max-height: none;
+        overflow-y: visible;
+        padding-right: 0;
+        gap: 18px;
+    }
+
+    .sop-group {
+        margin-bottom: 18px;
+    }
+
+    .kpi-grid {
+        order: 5;
+        gap: 14px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .historico-container {
+        order: 6;
+        margin-top: 0;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .historico-container canvas {
+        max-width: 100%;
+    }
+}
